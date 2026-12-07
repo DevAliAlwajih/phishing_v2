@@ -31,6 +31,7 @@ type Server struct {
 	Store    *Store
 	Pipe     *pipeline.Pipeline
 	Limits   emlparse.Limits
+	Limiter  *Limiter      // optional per-client rate limit on uploads
 	inflight chan struct{} // bounds concurrently running batches
 }
 
@@ -40,7 +41,12 @@ func NewServer(p *pipeline.Pipeline, lim emlparse.Limits, maxInflight int) *Serv
 
 func (s *Server) Routes() http.Handler {
 	mux := http.NewServeMux()
-	mux.HandleFunc("POST /api/batches", s.create)
+	create := http.HandlerFunc(s.create)
+	if s.Limiter != nil {
+		mux.HandleFunc("POST /api/batches", s.Limiter.Middleware(create))
+	} else {
+		mux.HandleFunc("POST /api/batches", create)
+	}
 	mux.HandleFunc("GET /api/batches/{id}/events", s.stream)
 	mux.HandleFunc("GET /api/health", func(w http.ResponseWriter, _ *http.Request) { w.Write([]byte("ok")) })
 	return secure(mux)

@@ -17,9 +17,9 @@ import (
 	"strings"
 	"time"
 
-	"phishbatch/internal/emlparse"
-	"phishbatch/internal/model"
-	"phishbatch/internal/pipeline"
+	"phishing_v2/internal/emlparse"
+	"phishing_v2/internal/model"
+	"phishing_v2/internal/pipeline"
 )
 
 const (

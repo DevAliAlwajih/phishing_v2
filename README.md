@@ -81,7 +81,7 @@ The stream closes after `batch_done`. Unknown batch → `404`.
 
 ## Run
 
-```bash
+```bash 
 cd backend
 go test -race ./...
 go run ./cmd/server          # listens on 127.0.0.1:8080 (ADDR env to change)

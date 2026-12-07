@@ -138,3 +138,18 @@ func TestOversizedUploadRejected(t *testing.T) {
 		t.Fatalf("got %d", resp.StatusCode)
 	}
 }
+
+func TestRateLimitReturns429(t *testing.T) {
+	p := pipeline.New(pipeline.Config{Workers: 2, FileTimeout: time.Second}, analysis.Heuristics{})
+	s := NewServer(p, emlparse.DefaultLimits, 10)
+	s.Limiter = NewLimiter(1, 2)
+	ts := httptest.NewServer(s.Routes())
+	defer ts.Close()
+	codes := []int{}
+	for i := 0; i < 4; i++ {
+		codes = append(codes, upload(t, ts.URL, []string{"a.eml"}, okEml).StatusCode)
+	}
+	if codes[0] != 202 || codes[1] != 202 || codes[2] != 429 {
+		t.Fatalf("codes %v", codes)
+	}
+}

@@ -81,16 +81,31 @@ The stream closes after `batch_done`. Unknown batch → `404`.
 
 ## Run
 
-```bash 
+```bash
+# backend
 cd backend
 go test -race ./...
-go run ./cmd/server          # listens on 127.0.0.1:8080 (ADDR env to change)
+AI_API_KEY=sk-... go run ./cmd/server      # omit the key for heuristics only
 
+# frontend (dev server proxies /api to :8080)
+cd frontend
+npm install
+npm run dev                                 # http://localhost:5173
+```
+
+API by hand:
+
+```bash
 curl -s -F files=@a.eml -F files=@b.eml http://127.0.0.1:8080/api/batches
 curl -sN http://127.0.0.1:8080/api/batches/<id>/events
 ```
+## Frontend notes
+
+- `reducer.ts` is a pure reducer keyed by file index. It is idempotent (replayed events after a reconnect are harmless) and never downgrades a finished row.
+- `useBatch.ts` uses the browser `EventSource`, which reconnects automatically and sends `Last-Event-ID`; the server replays what was missed.
+- `limits.ts` mirrors the server limits for quick feedback only; the server is the authority.
+
 # يتبقى
 ## Roadmap
 
-- **Day 2**: AI analyzer behind `model.Analyzer` with timeout, retry-with-backoff, circuit breaker and heuristic fallback; per-IP rate limit; React + TypeScript uploader consuming the SSE stream.
 - **Day 3**: labeled `.eml` benchmark + reproducible accuracy / false-positive-rate script; Go and React tests; edge-case fixes; docs cleanup.

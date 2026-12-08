@@ -30,19 +30,53 @@ func main() {
 		log.Fatalf("AI_BUDGET (%v) must be shorter than FILE_TIMEOUT (%v)", aiBudget, fileTimeout)
 	}
 
-	var ai model.Analyzer
-	if key := os.Getenv("AI_API_KEY"); key != "" {
-		ai = analysis.NewAI(analysis.AIConfig{
-			BaseURL:       env("AI_BASE_URL", "https://openrouter.ai/api/v1"),
-			APIKey:        key,
-			Model:         env("AI_MODEL", "openai/gpt-4o-mini"),
-			CallTimeout:   dur("AI_CALL_TIMEOUT", 8*time.Second),
-			MaxRetries:    num("AI_RETRIES", 2),
-			MaxConcurrent: num("AI_CONCURRENCY", 4),
+	var providers []analysis.Provider
+
+	// Primary: OpenRouter
+	if key := os.Getenv("OPENROUTER_API_KEY"); key != "" {
+		providers = append(providers, analysis.Provider{
+			Name: "openrouter",
+			Analyzer: analysis.NewAI(analysis.AIConfig{
+				BaseURL:       env("OPENROUTER_BASE_URL", "https://openrouter.ai/api/v1"),
+				APIKey:        key,
+				Model:         env("OPENROUTER_MODEL", "openrouter/free"),
+				CallTimeout:   dur("AI_CALL_TIMEOUT", 6*time.Second),
+				MaxRetries:    0,
+				MaxConcurrent: 1,
+			}),
 		})
-		log.Printf("AI analysis enabled (model %s)", env("AI_MODEL", "openai/gpt-4o-mini"))
+	}
+
+	// Fallback: Groq
+	if key := os.Getenv("GROQ_API_KEY"); key != "" {
+		groqModel := os.Getenv("GROQ_MODEL")
+
+		if groqModel == "" {
+			log.Printf("GROQ_API_KEY exists but GROQ_MODEL is empty")
+		} else {
+			providers = append(providers, analysis.Provider{
+				Name: "groq",
+				Analyzer: analysis.NewAI(analysis.AIConfig{
+					BaseURL:       env("GROQ_BASE_URL", "https://api.groq.com/openai/v1"),
+					APIKey:        key,
+					Model:         groqModel,
+					CallTimeout:   dur("AI_CALL_TIMEOUT", 6*time.Second),
+					MaxRetries:    0,
+					MaxConcurrent: 1,
+				}),
+			})
+		}
+	}
+
+	var ai model.Analyzer
+
+	if len(providers) > 0 {
+		ai = analysis.Fallback{
+			Providers: providers,
+		}
+		log.Printf("AI analysis enabled with %d provider(s)", len(providers))
 	} else {
-		log.Printf("AI_API_KEY not set: running with heuristics only")
+		log.Printf("No AI API keys configured: running with heuristics only")
 	}
 
 	pipe := pipeline.New(pipeline.Config{

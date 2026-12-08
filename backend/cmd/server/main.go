@@ -17,7 +17,9 @@ import (
 )
 
 func main() {
-	godotenv.Load()                       // Load .env file if it exists
+	if err := godotenv.Load(); err != nil {
+		log.Printf("No .env file loaded: %v", err)
+	} // Load .env file if it exists
 	addr := env("ADDR", "127.0.0.1:8080") // loopback by default
 
 	// Budgets: AI (per file, all retries included) < pipeline file deadline,

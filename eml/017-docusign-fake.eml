@@ -1,0 +1,33 @@
+From: "DocuSign" <dse@docusign-notify.example>
+To: user@mail.example.org
+Subject: Please sign: Agreement 7731
+Date: Mon, 02 Nov 2026 09:17:00 +0000
+Message-ID: <p017@gen.example>
+Reply-To: dse@docusign-notify-mail.example
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=softfail
+ smtp.mailfrom=docusign-notify.example; dkim=pass
+ header.d=docusign-notify.example; dmarc=none
+ header.from=docusign-notify.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6017267617136736320=="
+
+--===============6017267617136736320==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============6017267617136736320==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>Review and sign: <a href=3D"http:/=
+/203.0.113.140/sign">docusign.net/review</a></p></body></html>
+
+--===============6017267617136736320==--

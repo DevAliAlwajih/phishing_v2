@@ -1,0 +1,31 @@
+From: "Account Services" <noreply@acct-services.example>
+To: user@mail.example.org
+Subject: Your account will be suspended
+Date: Mon, 02 Nov 2026 09:29:00 +0000
+Message-ID: <p029@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=acct-services.example; dkim=pass
+ header.d=acct-services.example; dmarc=pass header.from=acct-services.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6013086205001346049=="
+
+--===============6013086205001346049==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============6013086205001346049==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>Verify now: <a href=3D"https://sho=
+rt.example/x9Qa2">short.example/x9Qa2</a></p></body></html>
+
+--===============6013086205001346049==--

@@ -1,0 +1,33 @@
+From: "LinkedIn" <invitations@linkedin-mail.example>
+To: user@mail.example.org
+Subject: You have 3 new connection requests
+Date: Mon, 02 Nov 2026 09:20:00 +0000
+Message-ID: <p020@gen.example>
+Reply-To: no-reply@lnkd-mailer.example
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=softfail
+ smtp.mailfrom=linkedin-mail.example; dkim=pass
+ header.d=linkedin-mail.example; dmarc=none header.from=linkedin-mail.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2230078824864383831=="
+
+--===============2230078824864383831==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============2230078824864383831==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>See who wants to connect: <a href=
+=3D"http://203.0.113.19/in">linkedin.com/comm/invitations</a></p></body></htm=
+l>
+
+--===============2230078824864383831==--

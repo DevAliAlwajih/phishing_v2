@@ -1,0 +1,19 @@
+From: "Sarah Kline" <sarah.kline@company-corp.example>
+To: user@mail.example.org
+Subject: Need a favor
+Date: Mon, 02 Nov 2026 09:14:00 +0000
+Message-ID: <p014@gen.example>
+Reply-To: sarah.kline.work@outlook-mail.example
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=softfail
+ smtp.mailfrom=company-corp.example; dkim=pass header.d=company-corp.example;
+ dmarc=none header.from=company-corp.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+I need 5 gift cards (100 each) for clients, urgent. Buy them and send the cod=
+es by reply. I'll reimburse you.

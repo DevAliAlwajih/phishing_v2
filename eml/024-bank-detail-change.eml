@@ -1,0 +1,18 @@
+From: "Accounts Payable" <ap@supplier-ltd.example>
+To: user@mail.example.org
+Subject: Updated bank details for future payments
+Date: Mon, 02 Nov 2026 09:24:00 +0000
+Message-ID: <p024@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=supplier-ltd.example; dkim=pass header.d=supplier-ltd.example;
+ dmarc=pass header.from=supplier-ltd.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Please note our bank account has changed. Use IBAN GB00 TEST 0000 0000 0001 f=
+or all future payments, effective immediately. Kindly confirm by reply.

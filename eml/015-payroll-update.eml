@@ -1,0 +1,33 @@
+From: "HR Department" <hr@company-corp-hr.example>
+To: user@mail.example.org
+Subject: Update your payroll details
+Date: Mon, 02 Nov 2026 09:15:00 +0000
+Message-ID: <p015@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=softfail
+ smtp.mailfrom=company-corp-hr.example; dkim=none
+ header.d=company-corp-hr.example; dmarc=none
+ header.from=company-corp-hr.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0557281457369995137=="
+
+--===============0557281457369995137==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============0557281457369995137==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>Update direct-deposit details befo=
+re Friday: <a href=3D"http://company-corp-hr.example.payroll-portal.example/l=
+ogin">company-corp.example/hr-portal</a></p></body></html>
+
+--===============0557281457369995137==--

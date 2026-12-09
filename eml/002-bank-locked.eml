@@ -1,0 +1,34 @@
+From: "Secure Bank" <alerts@securebank-verify.example>
+To: user@mail.example.org
+Subject: Your account has been locked
+Date: Mon, 02 Nov 2026 09:02:00 +0000
+Message-ID: <p002@gen.example>
+Reply-To: helpdesk@gmail-support.example
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=fail
+ smtp.mailfrom=securebank-verify.example; dkim=none
+ header.d=securebank-verify.example; dmarc=fail
+ header.from=securebank-verify.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4766946648683494532=="
+
+--===============4766946648683494532==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============4766946648683494532==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>Dear customer, your online banking=
+ is locked. <a href=3D"http://securebank-verify.example.evil.example/login">w=
+ww.securebank.example/unlock</a></p></body></html>
+
+--===============4766946648683494532==--

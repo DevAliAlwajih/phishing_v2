@@ -1,0 +1,31 @@
+From: "Post Office" <redelivery@postal-notice.example>
+To: user@mail.example.org
+Subject: Missed delivery - reschedule
+Date: Mon, 02 Nov 2026 09:19:00 +0000
+Message-ID: <p019@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=fail
+ smtp.mailfrom=postal-notice.example; dkim=none
+ header.d=postal-notice.example; dmarc=fail header.from=postal-notice.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2378115216916469137=="
+
+--===============2378115216916469137==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============2378115216916469137==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>Reschedule: <a href=3D"http://198.=
+51.100.8/r">postoffice.example/reschedule</a></p></body></html>
+
+--===============2378115216916469137==--

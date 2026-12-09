@@ -1,0 +1,18 @@
+From: "Support Team" <support@chat-helpdesk.example>
+To: user@mail.example.org
+Subject: Your account will be deactivated
+Date: Mon, 02 Nov 2026 09:31:00 +0000
+Message-ID: <p031@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=chat-helpdesk.example; dkim=pass
+ header.d=chat-helpdesk.example; dmarc=pass header.from=chat-helpdesk.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+We sent a 6-digit code to your phone. Reply with that code to keep your accou=
+nt active. If you do not reply in 1 hour it will be deleted.

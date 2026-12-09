@@ -1,0 +1,32 @@
+From: "Dropbox" <no-reply@dropbox-share.example>
+To: user@mail.example.org
+Subject: Q4 budget.xlsx was shared with you
+Date: Mon, 02 Nov 2026 09:16:00 +0000
+Message-ID: <p016@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=fail
+ smtp.mailfrom=dropbox-share.example; dkim=none
+ header.d=dropbox-share.example; dmarc=fail header.from=dropbox-share.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============3379589707359856927=="
+
+--===============3379589707359856927==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============3379589707359856927==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>Open the file: <a href=3D"http://s=
+hare-files.example.evil.example/q4">dropbox.com/s/q4-budget</a></p></body></h=
+tml>
+
+--===============3379589707359856927==--

@@ -1,0 +1,34 @@
+From: "DHL Express" <track@dhl-delivery-notice.example>
+To: user@mail.example.org
+Subject: Parcel on hold: pay 1.99 to release
+Date: Mon, 02 Nov 2026 09:04:00 +0000
+Message-ID: <p004@gen.example>
+Reply-To: refund@dhl-delivery-notice.example
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=fail
+ smtp.mailfrom=dhl-delivery-notice.example; dkim=none
+ header.d=dhl-delivery-notice.example; dmarc=fail
+ header.from=dhl-delivery-notice.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============0974196394555678485=="
+
+--===============0974196394555678485==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============0974196394555678485==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>Your parcel could not be delivered=
+. Pay the customs fee: <a href=3D"http://192.0.2.77/pay">dhl.com/track</a></p=
+></body></html>
+
+--===============0974196394555678485==--

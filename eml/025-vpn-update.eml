@@ -1,0 +1,33 @@
+From: "IT Department" <it@company-corp-support.example>
+To: user@mail.example.org
+Subject: Mandatory VPN client update
+Date: Mon, 02 Nov 2026 09:25:00 +0000
+Message-ID: <p025@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=company-corp-support.example; dkim=pass
+ header.d=company-corp-support.example; dmarc=pass
+ header.from=company-corp-support.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============6812379429685565755=="
+
+--===============6812379429685565755==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============6812379429685565755==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>All staff must install the new VPN=
+ client today: <a href=3D"https://company-corp-support.example/vpn">company-c=
+orp-support.example/vpn</a></p></body></html>
+
+--===============6812379429685565755==--

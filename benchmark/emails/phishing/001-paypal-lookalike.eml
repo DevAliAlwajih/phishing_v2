@@ -1,0 +1,34 @@
+From: "PayPal Service" <service@paypa1-secure.example>
+To: user@mail.example.org
+Subject: Action required: your account is limited
+Date: Mon, 02 Nov 2026 09:01:00 +0000
+Message-ID: <p001@gen.example>
+Reply-To: collect@evil-mail.example
+Return-Path: <bounce@other-host.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=fail
+ smtp.mailfrom=paypa1-secure.example; dkim=none
+ header.d=paypa1-secure.example; dmarc=fail header.from=paypa1-secure.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5080979747133093845=="
+
+--===============5080979747133093845==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============5080979747133093845==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>We noticed unusual activity. <a hr=
+ef=3D"http://203.0.113.9/signin">https://www.paypal.com/verify</a> to restore=
+ access within 24 hours or your account will be closed.</p></body></html>
+
+--===============5080979747133093845==--

@@ -1,0 +1,33 @@
+From: "Cloud Notes" <no-reply@cloudnotes.example>
+To: user@mail.example.org
+Subject: Reset your password
+Date: Mon, 02 Nov 2026 09:05:00 +0000
+Message-ID: <l005@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=cloudnotes.example; dkim=pass header.d=cloudnotes.example;
+ dmarc=pass header.from=cloudnotes.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8687692485308135994=="
+
+--===============8687692485308135994==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============8687692485308135994==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>You asked to reset your password. =
+<a href=3D"https://cloudnotes.example/reset?t=3Dabc123">cloudnotes.example/re=
+set</a> This link expires in 1 hour. If you didn't request this, ignore this =
+email.</p></body></html>
+
+--===============8687692485308135994==--

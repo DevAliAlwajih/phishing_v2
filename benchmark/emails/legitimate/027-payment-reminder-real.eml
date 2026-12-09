@@ -1,0 +1,32 @@
+From: "Utilities Co" <billing@utilitiesco.example>
+To: user@mail.example.org
+Subject: Final reminder: payment due in 3 days
+Date: Mon, 02 Nov 2026 09:27:00 +0000
+Message-ID: <l027@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=utilitiesco.example; dkim=pass header.d=utilitiesco.example;
+ dmarc=pass header.from=utilitiesco.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1997505815487249277=="
+
+--===============1997505815487249277==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============1997505815487249277==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>Your balance of 54.20 is due 12 No=
+v. Pay securely at <a href=3D"https://utilitiesco.example/pay">utilitiesco.ex=
+ample/pay</a> to avoid a late fee.</p></body></html>
+
+--===============1997505815487249277==--

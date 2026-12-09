@@ -1,0 +1,31 @@
+From: "Billing" <billing@hostingco.example>
+To: user@mail.example.org
+Subject: Invoice INV-2027-014
+Date: Mon, 02 Nov 2026 09:25:00 +0000
+Message-ID: <l025@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=hostingco.example; dkim=pass header.d=hostingco.example;
+ dmarc=pass header.from=hostingco.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2758529138749593168=="
+
+--===============2758529138749593168==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Your invoice is attached. You can also view it in your account.
+
+--===============2758529138749593168==
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice-2027-014.html"
+MIME-Version: 1.0
+
+PGh0bWw+PGJvZHk+SW52b2ljZSBJTlYtMjAyNy0wMTQgdG90YWwgMjkuMDA8L2JvZHk+PC9odG1s
+Pg==
+
+--===============2758529138749593168==--

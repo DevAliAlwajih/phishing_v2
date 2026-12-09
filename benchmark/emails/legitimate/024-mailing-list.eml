@@ -1,0 +1,20 @@
+From: "Dana Cole" <dana.cole@personal-mail.example>
+To: user@mail.example.org
+Subject: [golang-nuts] Question about context cancellation
+Date: Mon, 02 Nov 2026 09:24:00 +0000
+Message-ID: <l024@gen.example>
+Reply-To: golang-nuts@lists.example
+Return-Path: <golang-nuts+bounces@lists.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=personal-mail.example; dkim=pass
+ header.d=personal-mail.example; dmarc=pass header.from=personal-mail.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Has anyone seen goroutines leak when the parent context is cancelled before t=
+he child starts?

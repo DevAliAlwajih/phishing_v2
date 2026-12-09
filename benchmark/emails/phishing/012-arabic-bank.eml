@@ -1,0 +1,38 @@
+From:
+ =?utf-8?b?2KfZhNio2YbZgyDYp9mE2KPZh9mE2Yo=?= <alerts@ahli-bank-secure.example>
+To: user@mail.example.org
+Subject: =?utf-8?b?2KrZhSDYqti52YTZitmCINit2LPYp9io2YMgLSDZitix2KzZiSDYp9mE?=
+ =?utf-8?b?2KrYrdmC2YIg2YHZiNix2Kc=?=
+Date: Mon, 02 Nov 2026 09:12:00 +0000
+Message-ID: <p012@gen.example>
+Reply-To: support@gmail-help.example
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=fail
+ smtp.mailfrom=ahli-bank-secure.example; dkim=none
+ header.d=ahli-bank-secure.example; dmarc=fail
+ header.from=ahli-bank-secure.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1751975692688212698=="
+
+--===============1751975692688212698==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============1751975692688212698==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+PGh0bWw+PGJvZHkgc3R5bGU9J2ZvbnQtZmFtaWx5OkFyaWFsJz48cCBkaXI9J3J0bCc+2LnYstmK
+2LLZiiDYp9mE2LnZhdmK2YTYjCDYqtmFINiq2LnZhNmK2YIg2K3Ys9in2KjZgyDYp9mE2YXYtdix
+2YHZii4gPGEgaHJlZj0iaHR0cDovLzIwMy4wLjExMy43Ny92ZXJpZnkiPnd3dy5haGxpLWJhbmsu
+ZXhhbXBsZS92ZXJpZnk8L2E+INiu2YTYp9mEIDI0INiz2KfYudipINmI2KXZhNinINiz2YrYqtmF
+INil2LrZhNin2YIg2KfZhNit2LPYp9ioLjwvcD48L2JvZHk+PC9odG1sPg0K
+
+--===============1751975692688212698==--

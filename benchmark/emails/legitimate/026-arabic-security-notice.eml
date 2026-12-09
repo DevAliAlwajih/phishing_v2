@@ -1,0 +1,23 @@
+From:
+ =?utf-8?b?2KfZhNio2YbZgyDYp9mE2YjYt9mG2Yo=?= <notices@nationalbank.example>
+To: user@mail.example.org
+Subject: =?utf-8?b?2KXYtNi52KfYsTog2KrZhSDYqtiz2KzZitmEINin2YTYr9iu2YjZhCA=?=
+ =?utf-8?b?2YXZhiDYrNmH2KfYsiDYrNiv2YrYrw==?=
+Date: Mon, 02 Nov 2026 09:26:00 +0000
+Message-ID: <l026@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=nationalbank.example; dkim=pass header.d=nationalbank.example;
+ dmarc=pass header.from=nationalbank.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+2KrZhSDYqtiz2KzZitmEINin2YTYr9iu2YjZhCDYpdmE2Ykg2K3Ys9in2KjZgyDZhdmGINis2YfY
+p9iyINis2K/ZitivLiDYpdiw2Kcg2YPZhtiqINij2YbYqiDZhdmGINmC2KfZhSDYqNiw2YTZgyDZ
+gdmE2Kcg2K3Yp9is2Kkg2YTYo9mKINil2KzYsdin2KEuINmE2YYg2YbYt9mE2Kgg2YXZhtmDINmD
+2YTZhdipINin2YTZhdix2YjYsSDYudio2LEg2KfZhNio2LHZitivINin2YTYpdmE2YPYqtix2YjZ
+htmKINij2KjYr9inLg0K

@@ -1,0 +1,21 @@
+From: "HR Department" <hr@company-corp.example>
+To: user@mail.example.org
+Subject: Updated holiday schedule
+Date: Mon, 02 Nov 2026 09:19:00 +0000
+Message-ID: <l019@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Received:
+ from relay2.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:02 +0000
+Received:
+ from relay3.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:03 +0000
+Authentication-Results: mx.example.net; spf=softfail
+ smtp.mailfrom=company-corp.example; dkim=pass header.d=company-corp.example;
+ dmarc=none header.from=company-corp.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Please see the updated holiday schedule on the intranet.

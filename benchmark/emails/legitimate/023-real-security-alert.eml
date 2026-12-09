@@ -1,0 +1,19 @@
+From: "Cloud Notes" <security@cloudnotes.example>
+To: user@mail.example.org
+Subject: Security alert: new sign-in from a new device
+Date: Mon, 02 Nov 2026 09:23:00 +0000
+Message-ID: <l023@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=cloudnotes.example; dkim=pass header.d=cloudnotes.example;
+ dmarc=pass header.from=cloudnotes.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+We noticed a new sign-in to your account from a new device. If this was you, =
+no action is needed. If not, secure your account from Settings > Security in =
+the official app. We will never ask for your password.

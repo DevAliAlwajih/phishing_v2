@@ -1,0 +1,31 @@
+From: "Secure Mail" <noreply@secure-msg.example>
+To: user@mail.example.org
+Subject: You have a secure message
+Date: Mon, 02 Nov 2026 09:11:00 +0000
+Message-ID: <p011@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=fail
+ smtp.mailfrom=secure-msg.example; dkim=none header.d=secure-msg.example;
+ dmarc=fail header.from=secure-msg.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6534332014871800399=="
+
+--===============6534332014871800399==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Open the attached file to read your secure message.
+
+--===============6534332014871800399==
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="SecureMessage.html"
+MIME-Version: 1.0
+
+PGZvcm0gYWN0aW9uPSdodHRwOi8vMjAzLjAuMTEzLjUvcCc+PGlucHV0IG5hbWU9cHc+PC9mb3Jt
+Pg==
+
+--===============6534332014871800399==--

@@ -1,0 +1,15 @@
+From: "Omar Haddad" <omar.haddad@company-corp.example>
+To: user@mail.example.org
+Subject: Re: Q4 numbers
+Date: Mon, 02 Nov 2026 09:09:00 +0000
+Message-ID: <l009@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=company-corp.example; dkim=pass header.d=company-corp.example;
+ dmarc=pass header.from=company-corp.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Thanks, I've updated the spreadsheet. Let's go through it tomorrow morning.

@@ -1,0 +1,30 @@
+From: "Scanner" <scan@office-scan.example>
+To: user@mail.example.org
+Subject: Scanned document
+Date: Mon, 02 Nov 2026 09:10:00 +0000
+Message-ID: <p010@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=fail
+ smtp.mailfrom=office-scan.example; dkim=none header.d=office-scan.example;
+ dmarc=fail header.from=office-scan.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============4888638103801561803=="
+
+--===============4888638103801561803==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Your scanned document is attached.
+
+--===============4888638103801561803==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="scan_0042.pdf.exe"
+MIME-Version: 1.0
+
+TVqQZmFrZQ==
+
+--===============4888638103801561803==--

@@ -1,0 +1,16 @@
+From: "Julia Stone" <julia.stone@company-corp.example>
+To: user@mail.example.org
+Subject: Sprint planning - Tuesday 10:00
+Date: Mon, 02 Nov 2026 09:04:00 +0000
+Message-ID: <l004@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=company-corp.example; dkim=pass header.d=company-corp.example;
+ dmarc=pass header.from=company-corp.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi team, sprint planning is Tuesday at 10:00 in room B. Agenda attached in th=
+e wiki.

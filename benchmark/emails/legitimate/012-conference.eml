@@ -1,0 +1,18 @@
+From: "DevConf" <hello@devconf.example>
+To: user@mail.example.org
+Subject: Your registration is confirmed
+Date: Mon, 02 Nov 2026 09:12:00 +0000
+Message-ID: <l012@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=devconf.example; dkim=pass header.d=devconf.example; dmarc=pass
+ header.from=devconf.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+You are registered for DevConf 2027. Your ticket is attached to your account =
+page at https://devconf.example/ticket

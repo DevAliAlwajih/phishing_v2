@@ -1,0 +1,33 @@
+From: "CoinVault" <security@coinvault-wallet.example>
+To: user@mail.example.org
+Subject: Verify your wallet within 12 hours
+Date: Mon, 02 Nov 2026 09:07:00 +0000
+Message-ID: <p007@gen.example>
+Reply-To: support@coin-recover.example
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=fail
+ smtp.mailfrom=coinvault-wallet.example; dkim=none
+ header.d=coinvault-wallet.example; dmarc=fail
+ header.from=coinvault-wallet.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============5470734234819389525=="
+
+--===============5470734234819389525==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============5470734234819389525==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>Withdrawals suspended. <a href=3D"=
+http://198.51.100.99/connect">coinvault.com/verify</a></p></body></html>
+
+--===============5470734234819389525==--

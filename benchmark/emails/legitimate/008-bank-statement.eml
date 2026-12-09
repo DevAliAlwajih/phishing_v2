@@ -1,0 +1,18 @@
+From: "Metro Bank" <statements@metrobank.example>
+To: user@mail.example.org
+Subject: Your monthly statement is ready
+Date: Mon, 02 Nov 2026 09:08:00 +0000
+Message-ID: <l008@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=metrobank.example; dkim=pass header.d=metrobank.example;
+ dmarc=pass header.from=metrobank.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Your statement for October is available. Sign in through the official app or =
+website to view it. We will never ask for your password by email.

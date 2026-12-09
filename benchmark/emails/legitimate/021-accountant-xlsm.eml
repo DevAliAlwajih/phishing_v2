@@ -1,0 +1,31 @@
+From: "Fiona Wells" <fiona@wellsandco.example>
+To: user@mail.example.org
+Subject: Budget model with macros
+Date: Mon, 02 Nov 2026 09:21:00 +0000
+Message-ID: <l021@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=wellsandco.example; dkim=pass header.d=wellsandco.example;
+ dmarc=pass header.from=wellsandco.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2396427083686165353=="
+
+--===============2396427083686165353==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi, attached is the budget model we discussed. Please enable macros to use th=
+e scenario selector.
+
+--===============2396427083686165353==
+Content-Type: application/vnd.ms-excel.sheet.macroEnabled.12
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Budget_Model_2027.xlsm"
+MIME-Version: 1.0
+
+UEsDBGZha2U=
+
+--===============2396427083686165353==--

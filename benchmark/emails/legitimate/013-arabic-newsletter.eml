@@ -1,0 +1,33 @@
+From: =?utf-8?b?2YXYqtis2LEg2KfZhNiu2YTZitis?= <news@gulfshop.example>
+To: user@mail.example.org
+Subject: =?utf-8?b?2LnYsdmI2LYg2YbZh9in2YrYqSDYp9mE2KPYs9io2YjYuQ==?=
+Date: Mon, 02 Nov 2026 09:13:00 +0000
+Message-ID: <l013@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=gulfshop.example; dkim=pass header.d=gulfshop.example;
+ dmarc=pass header.from=gulfshop.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============3341320316807492091=="
+
+--===============3341320316807492091==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============3341320316807492091==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+PGh0bWw+PGJvZHkgc3R5bGU9J2ZvbnQtZmFtaWx5OkFyaWFsJz48cCBkaXI9J3J0bCc+2K7YtdmF
+IDIwJSDYudmE2Ykg2KzZhdmK2Lkg2KfZhNmF2YbYqtis2KfYqjogPGEgaHJlZj0iaHR0cHM6Ly9n
+dWxmc2hvcC5leGFtcGxlL29mZmVycyI+Z3VsZnNob3AuZXhhbXBsZS9vZmZlcnM8L2E+PC9wPjwv
+Ym9keT48L2h0bWw+DQo=
+
+--===============3341320316807492091==--

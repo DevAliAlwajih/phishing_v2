@@ -1,0 +1,29 @@
+From: "Dev Ops" <devops@company-corp.example>
+To: user@mail.example.org
+Subject: Staging environment is ready
+Date: Mon, 02 Nov 2026 09:22:00 +0000
+Message-ID: <l022@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=company-corp.example; dkim=pass header.d=company-corp.example;
+ dmarc=pass header.from=company-corp.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8999477535055501983=="
+
+--===============8999477535055501983==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============8999477535055501983==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>Staging: <a href=3D"http://10.0.4.=
+12:8080/">http://10.0.4.12:8080/</a></p></body></html>
+
+--===============8999477535055501983==--

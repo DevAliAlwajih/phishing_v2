@@ -1,0 +1,20 @@
+From: "Lottery Board" <claims@intl-lottery-board.example>
+To: user@mail.example.org
+Subject: You have won 1,500,000
+Date: Mon, 02 Nov 2026 09:27:00 +0000
+Message-ID: <p027@gen.example>
+Reply-To: claims.agent@yahoo-mail.example
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=intl-lottery-board.example; dkim=pass
+ header.d=intl-lottery-board.example; dmarc=pass
+ header.from=intl-lottery-board.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Your email was selected in our international draw. To release your winnings, =
+send your full name, address and a processing fee of 250.

@@ -1,0 +1,17 @@
+From: "GitHub" <notifications@github.example>
+To: user@mail.example.org
+Subject: [repo] New comment on pull request #42
+Date: Mon, 02 Nov 2026 09:02:00 +0000
+Message-ID: <l002@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=github.example;
+ dkim=pass header.d=github.example; dmarc=pass header.from=github.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Alex commented on your pull request. View it at https://github.example/org/re=
+po/pull/42

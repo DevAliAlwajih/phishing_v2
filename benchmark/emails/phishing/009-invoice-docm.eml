@@ -1,0 +1,32 @@
+From: "Accounts" <billing@vendor-invoices.example>
+To: user@mail.example.org
+Subject: Invoice 88213 attached
+Date: Mon, 02 Nov 2026 09:09:00 +0000
+Message-ID: <p009@gen.example>
+Reply-To: pay@vendor-invoices-mail.example
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=softfail
+ smtp.mailfrom=vendor-invoices.example; dkim=pass
+ header.d=vendor-invoices.example; dmarc=none
+ header.from=vendor-invoices.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6981382613252501440=="
+
+--===============6981382613252501440==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please find the invoice attached. Enable editing to view.
+
+--===============6981382613252501440==
+Content-Type: application/vnd.ms-word.document.macroEnabled.12
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="Invoice_88213.docm"
+MIME-Version: 1.0
+
+UEsDBGZha2U=
+
+--===============6981382613252501440==--

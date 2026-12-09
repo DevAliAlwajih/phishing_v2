@@ -1,0 +1,18 @@
+From: "Payroll" <payroll@company-corp.example>
+To: user@mail.example.org
+Subject: Scan to confirm your benefits enrollment
+Date: Mon, 02 Nov 2026 09:28:00 +0000
+Message-ID: <p028@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=company-corp.example; dkim=pass header.d=company-corp.example;
+ dmarc=pass header.from=company-corp.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Open your phone camera and scan the QR code in the attached poster to confirm=
+ your benefits enrollment before the deadline. Do not forward this message.

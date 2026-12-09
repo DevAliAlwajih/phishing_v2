@@ -1,0 +1,18 @@
+From:
+ =?utf-8?b?2K7Yp9mE2K8g2KfZhNi52YTZig==?= <khaled.ali@company-corp.example>
+To: user@mail.example.org
+Subject: =?utf-8?b?2KfYrNiq2YXYp9i5INin2YTYutiv?=
+Date: Mon, 02 Nov 2026 09:14:00 +0000
+Message-ID: <l014@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=company-corp.example; dkim=pass header.d=company-corp.example;
+ dmarc=pass header.from=company-corp.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+2YXYsdit2KjYp9iMINin2YTYp9is2KrZhdin2Lkg2LrYr9inINin2YTYs9in2LnYqSDYp9mE2LnY
+p9i02LHYqSDZgdmKINmC2KfYudipINin2YTYp9is2KrZhdin2LnYp9iqINin2YTYsdim2YrYs9mK
+2KkuINmK2LHYrNmJINil2K3Yttin2LEg2KfZhNiq2YLYp9ix2YrYsS4NCg==

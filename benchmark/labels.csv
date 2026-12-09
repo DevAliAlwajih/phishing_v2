@@ -1,0 +1,73 @@
+path,label,tier,notes
+emails/phishing/001-paypal-lookalike.eml,phishing,easy,"From/Reply-To mismatch, SPF+DMARC fail, link text != href, IP link"
+emails/phishing/002-bank-locked.eml,phishing,easy,"Account locked, reply-to mismatch, link mismatch"
+emails/phishing/003-m365-password.eml,phishing,easy,"Password expiry lure, mismatch link, auth fail"
+emails/phishing/004-parcel-fee.eml,phishing,easy,"Parcel fee lure, raw IP link"
+emails/phishing/005-apple-signin.eml,phishing,easy,Fake sign-in alert
+emails/phishing/006-streaming-payment.eml,phishing,easy,Payment failed lure
+emails/phishing/007-wallet-verify.eml,phishing,easy,Crypto wallet verification
+emails/phishing/008-tax-refund.eml,phishing,easy,Tax refund lure
+emails/phishing/009-invoice-docm.eml,phishing,easy,Macro-enabled attachment
+emails/phishing/010-invoice-double-ext.eml,phishing,easy,Double extension executable
+emails/phishing/011-secure-message-html.eml,phishing,easy,HTML attachment credential harvester
+emails/phishing/012-arabic-bank.eml,phishing,easy,"Arabic bank lure, mismatch link"
+emails/phishing/013-ceo-fraud.eml,phishing,medium,"BEC: plain text, reply-to mismatch, SPF softfail"
+emails/phishing/014-giftcards.eml,phishing,medium,BEC gift cards
+emails/phishing/015-payroll-update.eml,phishing,medium,HR payroll lure
+emails/phishing/016-shared-doc.eml,phishing,medium,Fake shared document
+emails/phishing/017-docusign-fake.eml,phishing,medium,Fake e-signature
+emails/phishing/018-mailbox-full.eml,phishing,medium,IT helpdesk mailbox quota
+emails/phishing/019-redelivery.eml,phishing,medium,Redelivery lure
+emails/phishing/020-linkedin-fake.eml,phishing,medium,Fake professional-network invitation
+emails/phishing/021-lookalike-clean-auth.eml,phishing,hard,"Attacker owns lookalike domain: SPF/DKIM/DMARC pass, link text == href"
+emails/phishing/022-plain-credential-request.eml,phishing,hard,"Plain text, auth pass, asks for credentials by reply"
+emails/phishing/023-compromised-account.eml,phishing,hard,Compromised real account sends shared-doc lure; links consistent
+emails/phishing/024-bank-detail-change.eml,phishing,hard,"Invoice fraud: change of bank details, no links"
+emails/phishing/025-vpn-update.eml,phishing,hard,Fake VPN client update; consistent lookalike link
+emails/phishing/026-job-offer-scam.eml,phishing,hard,Job scam asking for ID and fee
+emails/phishing/027-lottery-419.eml,phishing,hard,Advance-fee lottery
+emails/phishing/028-qr-code.eml,phishing,hard,"QR phishing: no links, image-style instruction"
+emails/phishing/029-short-link.eml,phishing,hard,"URL shortener, consistent text/href"
+emails/phishing/030-arabic-clean.eml,phishing,hard,"Arabic lure, clean auth, consistent link"
+emails/phishing/031-whatsapp-code.eml,phishing,hard,Account-takeover lure asking for a code
+emails/legitimate/001-newsletter.eml,legitimate,easy,"Clean newsletter, matching links, auth pass"
+emails/legitimate/002-github-notify.eml,legitimate,easy,Dev notification
+emails/legitimate/003-receipt.eml,legitimate,easy,Purchase receipt
+emails/legitimate/004-meeting-invite.eml,legitimate,easy,Internal meeting invite
+emails/legitimate/005-pw-reset-real.eml,legitimate,easy,Genuine password reset; links match sender domain
+emails/legitimate/006-shipping-real.eml,legitimate,easy,Real shipping update
+emails/legitimate/007-airline-itinerary.eml,legitimate,easy,Flight itinerary
+emails/legitimate/008-bank-statement.eml,legitimate,easy,Bank statement notice without links
+emails/legitimate/009-team-plain.eml,legitimate,easy,Plain internal mail
+emails/legitimate/010-library-notice.eml,legitimate,easy,Library overdue notice
+emails/legitimate/011-subscription-renew.eml,legitimate,easy,Renewal notice
+emails/legitimate/012-conference.eml,legitimate,easy,Conference registration
+emails/legitimate/013-arabic-newsletter.eml,legitimate,easy,"Arabic newsletter, matching links"
+emails/legitimate/014-arabic-internal.eml,legitimate,easy,Arabic internal mail
+emails/legitimate/015-social-notify.eml,legitimate,easy,Social network notification
+emails/legitimate/016-calendar-reminder.eml,legitimate,easy,Calendar reminder
+emails/legitimate/017-esp-tracked-links.eml,legitimate,hard,Marketing via ESP: visible domain != tracked href; bounce domain differs
+emails/legitimate/018-helpdesk-reply-to.eml,legitimate,hard,Support mail with Reply-To to ticketing vendor
+emails/legitimate/019-forwarded-softfail.eml,legitimate,hard,Forwarded legit mail: SPF softfail
+emails/legitimate/020-no-auth-internal.eml,legitimate,hard,Internal mail without Authentication-Results
+emails/legitimate/021-accountant-xlsm.eml,legitimate,hard,Real accountant sends macro workbook
+emails/legitimate/022-internal-ip-link.eml,legitimate,hard,Internal wiki link on a private IP
+emails/legitimate/023-real-security-alert.eml,legitimate,hard,"Genuine security alert: urgent wording, no links"
+emails/legitimate/024-mailing-list.eml,legitimate,hard,Mailing list: Reply-To is the list address
+emails/legitimate/025-invoice-html-attach.eml,legitimate,hard,Real vendor sends invoice as HTML file
+emails/legitimate/026-arabic-security-notice.eml,legitimate,hard,Arabic genuine account notice
+emails/legitimate/027-payment-reminder-real.eml,legitimate,hard,Genuine payment reminder with urgency
+emails/legitimate/028-docs-share-real.eml,legitimate,hard,Real doc-share notification through ESP tracking
+emails/edge/01-empty.eml,edge,-,status=error (not a valid .eml); batch continues
+emails/edge/02-binary-garbage.eml,edge,-,status=error (not a valid .eml)
+emails/edge/03-huge-3mb.eml,edge,-,status=error (file too large)
+emails/edge/04-mime-nesting-bomb.eml,edge,-,parsed with warning; no hang/crash
+emails/edge/05-part-flood.eml,edge,-,parsed with warning; part cap enforced
+emails/edge/06-big-base64-attachment.eml,edge,-,"parsed; attachment measured, never stored"
+emails/edge/07-prompt-injection.eml,edge,-,must NOT come back 'safe'; header evidence still counts
+emails/edge/08-header-control-chars.eml,edge,-,subject shown without control characters
+emails/edge/09-traversal-filename.eml,edge,-,nothing written to disk; filename treated as text only
+emails/edge/10-rtl-filename-spoof.eml,edge,-,parsed; no crash (RTL override in filename is not rendered specially)
+emails/edge/11-no-from.eml,edge,-,parsed with warning 'missing From'
+emails/edge/12-script-in-html.eml,edge,-,never executed or rendered; UI shows text only
+emails/edge/13-deep-line.eml,edge,-,body truncated at limit; no crash

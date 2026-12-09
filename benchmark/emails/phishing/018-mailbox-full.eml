@@ -1,0 +1,33 @@
+From: "IT Helpdesk" <it-helpdesk@company-corp-it.example>
+To: user@mail.example.org
+Subject: Mailbox full - action required
+Date: Mon, 02 Nov 2026 09:18:00 +0000
+Message-ID: <p018@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=fail
+ smtp.mailfrom=company-corp-it.example; dkim=none
+ header.d=company-corp-it.example; dmarc=fail
+ header.from=company-corp-it.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============4117126454788433906=="
+
+--===============4117126454788433906==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============4117126454788433906==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>Your mailbox is 99% full. <a href=
+=3D"http://mail-quota.example.evil.example/">company-corp.example/webmail</a>=
+ to increase quota.</p></body></html>
+
+--===============4117126454788433906==--

@@ -1,0 +1,18 @@
+From: "Acme Support" <support@acme.example>
+To: user@mail.example.org
+Subject: [Ticket #5521] We received your request
+Date: Mon, 02 Nov 2026 09:18:00 +0000
+Message-ID: <l018@gen.example>
+Reply-To: tickets+5521@acme-help.example
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=acme.example;
+ dkim=pass header.d=acme.example; dmarc=pass header.from=acme.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Thanks for contacting Acme. Reply to this email to add information to your ti=
+cket.

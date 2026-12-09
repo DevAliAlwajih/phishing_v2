@@ -1,0 +1,19 @@
+From: "Mark Dalton (CEO)" <mark.dalton@company-corp.example>
+To: user@mail.example.org
+Subject: Quick favor - confidential
+Date: Mon, 02 Nov 2026 09:13:00 +0000
+Message-ID: <p013@gen.example>
+Reply-To: mark.dalton.ceo@proton-mail.example
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=softfail
+ smtp.mailfrom=company-corp.example; dkim=pass header.d=company-corp.example;
+ dmarc=none header.from=company-corp.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Are you at your desk? I need you to handle a confidential payment today. Repl=
+y here, I'm in meetings and can't take calls.

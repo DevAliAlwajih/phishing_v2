@@ -1,0 +1,35 @@
+From: =?utf-8?b?2K7Yr9mF2Kkg2KfZhNi52YXZhNin2KE=?= <care@mobily-care.example>
+To: user@mail.example.org
+Subject: =?utf-8?b?2KrYrdiv2YrYqyDYqNmK2KfZhtin2Kog2KfZhNmH2YjZitipINmF2Lc=?=
+ =?utf-8?b?2YTZiNio?=
+Date: Mon, 02 Nov 2026 09:30:00 +0000
+Message-ID: <p030@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=mobily-care.example; dkim=pass header.d=mobily-care.example;
+ dmarc=pass header.from=mobily-care.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2176258908924070298=="
+
+--===============2176258908924070298==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============2176258908924070298==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+PGh0bWw+PGJvZHkgc3R5bGU9J2ZvbnQtZmFtaWx5OkFyaWFsJz48cCBkaXI9J3J0bCc+2YTYqtis
+2YbYqCDYpdmK2YLYp9mBINin2YTYrtiv2YXYqdiMINmK2LHYrNmJINiq2K3Yr9mK2Ksg2KjZitin
+2YbYp9iqINin2YTZh9mI2YrYqSDYudio2LEgPGEgaHJlZj0iaHR0cHM6Ly9tb2JpbHktY2FyZS5l
+eGFtcGxlL3VwZGF0ZSI+bW9iaWx5LWNhcmUuZXhhbXBsZS91cGRhdGU8L2E+INiu2YTYp9mEINiz
+2KfYudiq2YrZhi48L3A+PC9ib2R5PjwvaHRtbD4NCg==
+
+--===============2176258908924070298==--

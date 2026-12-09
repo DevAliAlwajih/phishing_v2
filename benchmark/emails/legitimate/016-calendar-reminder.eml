@@ -1,0 +1,15 @@
+From: "Calendar" <calendar-noreply@workspace.example>
+To: user@mail.example.org
+Subject: Reminder: Dentist appointment tomorrow
+Date: Mon, 02 Nov 2026 09:16:00 +0000
+Message-ID: <l016@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=workspace.example; dkim=pass header.d=workspace.example;
+ dmarc=pass header.from=workspace.example
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Dentist appointment tomorrow at 16:00.

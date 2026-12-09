@@ -1,0 +1,12 @@
+From: "Nina Park" <nina.park@company-corp.example>
+To: user@mail.example.org
+Subject: Lunch?
+Date: Mon, 02 Nov 2026 09:20:00 +0000
+Message-ID: <l020@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Want to grab lunch at 12:30?

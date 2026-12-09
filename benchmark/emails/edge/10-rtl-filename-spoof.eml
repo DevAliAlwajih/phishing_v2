@@ -1,0 +1,15 @@
+From: a@b.example
+To: u@c.example
+Subject: edge
+Content-Type: multipart/mixed; boundary=B
+
+--B
+Content-Type: text/plain
+
+hi
+--B
+Content-Type: application/octet-stream
+Content-Disposition: attachment; filename="invoice‮fdp.exe"
+
+MZ
+--B--

@@ -1,0 +1,31 @@
+From: "ParcelGo" <updates@parcelgo.example>
+To: user@mail.example.org
+Subject: Your package is out for delivery
+Date: Mon, 02 Nov 2026 09:06:00 +0000
+Message-ID: <l006@gen.example>
+Received:
+ from relay0.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:00 +0000
+Received:
+ from relay1.example.net by mx.example.org; Mon, 02 Nov 2026 09:00:01 +0000
+Authentication-Results: mx.example.net; spf=pass
+ smtp.mailfrom=parcelgo.example; dkim=pass header.d=parcelgo.example;
+ dmarc=pass header.from=parcelgo.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2012074505754116370=="
+
+--===============2012074505754116370==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This message requires an HTML-capable mail client.
+
+--===============2012074505754116370==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body style=3D'font-family:Arial'><p>Track it: <a href=3D"https://parce=
+lgo.example/track/PG123456">parcelgo.example/track</a></p></body></html>
+
+--===============2012074505754116370==--

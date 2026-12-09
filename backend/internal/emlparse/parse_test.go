@@ -118,3 +118,32 @@ func FuzzParse(f *testing.F) {
 		_, _ = Parse(strings.NewReader(s), DefaultLimits)
 	})
 }
+func TestExtractTextAndHTMLBodies(t *testing.T) {
+	raw := "From: sender@example.com\r\n" +
+		"MIME-Version: 1.0\r\n" +
+		"Content-Type: multipart/alternative; boundary=ALT\r\n\r\n" +
+
+		"--ALT\r\n" +
+		"Content-Type: text/plain; charset=utf-8\r\n" +
+		"Content-Transfer-Encoding: quoted-printable\r\n\r\n" +
+		"Please verify=20your account.\r\n" +
+
+		"--ALT\r\n" +
+		"Content-Type: text/html; charset=utf-8\r\n\r\n" +
+		"<p>Please <b>verify</b> your account.</p>\r\n" +
+
+		"--ALT--\r\n"
+
+	e, err := Parse(strings.NewReader(raw), DefaultLimits)
+	if err != nil {
+		t.Fatal(err)
+	}
+
+	if !strings.Contains(e.TextBody, "Please verify your account.") {
+		t.Fatalf("plain text body not extracted correctly: %q", e.TextBody)
+	}
+
+	if !strings.Contains(e.HTMLBody, "<b>verify</b>") {
+		t.Fatalf("HTML body not extracted correctly: %q", e.HTMLBody)
+	}
+}

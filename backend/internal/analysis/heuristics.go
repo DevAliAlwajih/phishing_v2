@@ -27,13 +27,33 @@ func Score(e *emlparse.Email) model.Verdict {
 		s += w
 		why = append(why, fmt.Sprintf(format, a...))
 	}
+	if strings.TrimSpace(e.FromAddr) == "" {
+		add(0.30, "missing or unparseable From header")
+	}
 
-	if e.ReplyToAddr != "" && domainOf(e.ReplyToAddr) != e.FromDomain {
-		add(0.25, "Reply-To domain (%s) differs from From domain (%s)", domainOf(e.ReplyToAddr), e.FromDomain)
+	replyToDomain := domainOf(e.ReplyToAddr)
+	returnPathDomain := domainOf(e.ReturnPath)
+
+	// A shared Reply-To and Return-Path domain may indicate
+	// normal mailing-list routing. Avoid counting the same
+	// routing deviation twice.
+	sharedRoutingDomain := replyToDomain != "" &&
+		returnPathDomain != "" &&
+		replyToDomain == returnPathDomain &&
+		replyToDomain != e.FromDomain
+
+	if e.ReplyToAddr != "" &&
+		replyToDomain != e.FromDomain &&
+		!sharedRoutingDomain {
+		add(0.25, "Reply-To domain (%s) differs from From domain (%s)",
+			replyToDomain, e.FromDomain)
 	}
-	if e.ReturnPath != "" && domainOf(e.ReturnPath) != e.FromDomain {
-		add(0.10, "Return-Path domain (%s) differs from From domain", domainOf(e.ReturnPath))
+
+	if e.ReturnPath != "" && returnPathDomain != e.FromDomain {
+		add(0.10, "Return-Path domain (%s) differs from From domain",
+			returnPathDomain)
 	}
+
 	if e.Auth.SPF == "fail" || e.Auth.SPF == "softfail" {
 		add(0.20, "SPF %s", e.Auth.SPF)
 	}

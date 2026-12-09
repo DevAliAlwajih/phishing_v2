@@ -33,3 +33,30 @@ func TestLegitScoresSafe(t *testing.T) {
 		t.Fatalf("%+v", v)
 	}
 }
+
+func TestMissingFromIsNotSafe(t *testing.T) {
+	e := parse(t, "To: user@example.com\r\n"+
+		"Subject: no sender\r\n\r\n"+
+		"Hello\r\n")
+
+	v := Score(e)
+
+	if v.Label == model.LabelSafe {
+		t.Fatalf("missing From must not be safe: %+v", v)
+	}
+}
+
+func TestMailingListRoutingDoesNotDoubleCount(t *testing.T) {
+	e := parse(t,
+		"From: dana@personal-mail.example\r\n"+
+			"Reply-To: golang-nuts@lists.example\r\n"+
+			"Return-Path: <golang-nuts+bounces@lists.example>\r\n"+
+			"Authentication-Results: mx.example; spf=pass; dkim=pass; dmarc=pass\r\n\r\n"+
+			"Hello mailing list\r\n")
+
+	v := Score(e)
+
+	if v.Label != model.LabelSafe {
+		t.Fatalf("legitimate mailing-list routing should remain safe: %+v", v)
+	}
+}
